@@ -16,7 +16,7 @@ int main() {
     cout << "hasil :" << a + b << endl;}
   else if(c == '-') {
     cout << "hasil :" << a - b << endl;}
-  else if(c == 'x' {
+  else if(c == 'x') {
     cout << "hasil :" << a * b << endl;}
   else{ cout << "invalid expression" << endl;}
 }
