@@ -1,4 +1,4 @@
 # basic-calculator
-a started calculator project:]
+a starter calculator project:]
  this a calculator made by [zaquan rahka]
 -thankyou
